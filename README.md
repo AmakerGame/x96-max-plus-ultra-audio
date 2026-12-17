@@ -57,7 +57,8 @@ The files in this repository fix all four points.
 | `docs/` | Architecture, kernel integration guide, verified status, artifact list |
 
 Release assets (prebuilt DTB, modules, scripts, and the complete
-`6.18.64-audio-power` kernel package) are attached to the GitHub release.
+`6.18.64-audio-power` kernel package) are attached to the
+[v4-6.18.64 release](https://github.com/AmakerGame/x96-max-plus-ultra-audio/releases/tag/v4-6.18.64).
 
 ## Quick start (Armbian, kernel 6.18.64-meson64)
 

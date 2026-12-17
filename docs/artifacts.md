@@ -20,6 +20,8 @@ From `files/sha256sums`:
 
 ## Release assets
 
+Attached to the [v4-6.18.64 release](https://github.com/AmakerGame/x96-max-plus-ultra-audio/releases/tag/v4-6.18.64).
+
 - `x96-audio-v4-artifacts.tar.gz` — DTB, modules, scripts, DTS, patch,
   sha256sums, README.
 - `6.18.64-audio-power.tar.gz` — SHA-256
@@ -36,12 +38,15 @@ From `files/sha256sums`:
 - `dtb-amlogic-6.18.64-meson64.tar.gz` — flat DTB set including the v4
   `meson-sc2-x96-max-plus-ultra.dtb`.
 - `header-6.18.64-meson64.tar.gz` — devmfc headers (unchanged).
-- `modules-6.18.64-meson64.tar.gz` — devmfc modules plus:
+- `modules-6.18.64-meson64.tar.gz` — devmfc modules plus (paths relative to
+  the extracted `6.18.64-meson64/` root):
   - `kernel/sound/soc/meson/s4-audio-clkc.ko`,
     `s4-toacodec.ko`, `s4-tohdmitx.ko`;
   - `kernel/extra/x96-poweroff.ko`;
   - W1: `aml_sdio.ko`, `vlsicomm.ko`, `sdio_bt.ko`.
-  `modules.dep`/aliases are regenerated with `depmod`.
+  `modules.dep`/aliases are regenerated with `depmod`. The base package also
+  ships `snd-soc-meson-s4-tocodec-control.ko` and
+  `snd-soc-meson-s4-padout.ko`.
 
 ## Base kernel
 

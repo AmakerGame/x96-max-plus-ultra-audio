@@ -36,7 +36,7 @@ The mixer script selects exactly these routes:
 - `TDMOUT_B SRC SEL` = `IN 0`
 - `TOACODEC SRC` = `I2S B`, `TOACODEC OUT EN` = on
 - `ACODEC Playback Switch` = on, `ACODEC Playback Volume` = 85 %
-- `TOHDMITX Switch` = on, `TOHDMITX I2S SRC` = `I2S B`
+- `TOHDMITX Switch` (or `TOHDMITX I2S OUT EN`) = on, `TOHDMITX I2S SRC` = `I2S B`
 - optional `ACODEC Playback Channel Mode` = `Stereo`
 
 ## 2. Device tree changes
