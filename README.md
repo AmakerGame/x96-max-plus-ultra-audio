@@ -16,7 +16,7 @@ Tested setup:
 
 **Status:** the ALSA card registers, the mixer service applies the DAPM
 controls, `aplay` returns 0, and the box powers off correctly. Audible output
-on Line-out and HDMI has **not yet been confirmed by a listener**. See
+on Line-out and HDMI has been confirmed by listening. See
 [docs/verified-status.md](docs/verified-status.md).
 
 ## Why audio does not work out of the box
@@ -97,7 +97,6 @@ In short:
 
 ## Known limitations
 
-- Audible sound on Line-out/HDMI is not confirmed by the user yet.
 - `power-domains` for `clkc_audio` follows the upstream S4/SC2 DTS and is not
   separately verified on hardware.
 - The modules are built for `6.18.64-meson64` (`vermagic` must match your

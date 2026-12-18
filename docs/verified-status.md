@@ -15,6 +15,7 @@
   `6.18.64-meson64 SMP preempt mod_unload aarch64`.
 - `/usr/local/sbin/x96-audio-mixer.sh` applies all 10 mixer controls.
 - `aplay` returns 0.
+- Audible output on Line-out and HDMI has been confirmed by listening.
 - `x96-poweroff.ko` powers the box off (remote power button turns it on
   again; cold boot starts Android, `adb reboot update` starts Armbian).
 - DTB SHA-256 `781ccc6f93e67ea89a95a1db326ede8155704511204dc9b48d59d2b0c47bb1dd`
@@ -22,9 +23,6 @@
 
 ## Not verified / limitations
 
-- **Audible output** on Line-out and HDMI has not been confirmed by a
-  listener yet. Registering the card and returning 0 from `aplay` is not proof
-  of sound at the jack/HDMI connector.
 - `power-domains = <&pwrc 10>` on `clkc_audio` follows the upstream S4/SC2
   DTS and is not separately verified on hardware.
 - The amplifier `dioo2133` (enable GPIOH_8, VCC5V regulator GPIOH_7) is taken
